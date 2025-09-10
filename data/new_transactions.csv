@@ -1,0 +1,6 @@
+TransactionID,Amount,CustomerID,Location
+T1001,120.50,2001,London
+T1002,5000.00,2002,New York
+T1003,75.25,2003,Tokyo
+T1004,9999.99,2004,Paris
+T1005,250.00,2005,Berlin
